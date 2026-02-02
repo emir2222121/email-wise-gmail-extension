@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "EmailWise Assist – Gmail Sidebar",
+  "version": "0.1.0",
+  "description": "Gmail sidebar that embeds the EmailWise Assist Lovable app and passes email context.",
+  "permissions": [
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://mail.google.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
+
